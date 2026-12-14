@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="PropertyGuard – Your Trust, Our Priority. Buy and rent properties in Pakistan with confidence across Karachi, Lahore, and Islamabad."
+  />
+  <title>PropertyGuard | Your Trust, Our Priority – Pakistan Real Estate</title>
+
+  <!-- Google Fonts (Pure CSS typography with system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= TOP TRUST BANNER ================= -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p class="top-slogan">
+        <span class="gold-dot" aria-hidden="true"></span>
+        <strong>PropertyGuard</strong> – Your Trust, Our Priority. Buy Property with Confidence.
+      </p>
+      <div class="top-bar-actions">
+        <span class="top-notice">Always verify property documents with official authorities</span>
+        <a href="#report-listing" class="top-report-link">Report Suspicious Listing</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="PropertyGuard Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <path
+              d="M18 3L5 8.5V17.5C5 25.5 10.6 32.1 18 34C25.4 32.1 31 25.5 31 17.5V8.5L18 3Z"
+              fill="#0B1F3A"
+              stroke="#C9A227"
+              stroke-width="2"
+            />
+            <path
+              d="M11.5 18.5L18 13L24.5 18.5V25H20.5V20.5H15.5V25H11.5V18.5Z"
+              fill="#C9A227"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Property<span>Guard</span></span>
+          <span class="brand-tag">Safe Pakistan Real Estate (By Mehak Asad Khan</span>
+        </span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#buy">Buy</a></li>
+          <li><a href="#rent">Rent</a></li>
+          <li><a href="#companies">Construction Companies</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <a href="#confidence" class="nav-cta">Safety Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80"
+          alt="Luxury modern residential bungalow with architectural lighting and landscaped lawn"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="hero-badge">Pakistan's Fraud-Aware Real Estate Platform</span>
+        <h1 class="hero-title">
+          PropertyGuard – Your Trust, Our Priority.
+          <span class="hero-highlight">Buy Property with Confidence.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Explore verified-style homes, apartments, and villas across Karachi, Lahore, and Islamabad
+          with clear pricing in PKR, transparent seller guidance, and essential document-checking
+          resources designed to protect buyers from scams.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#properties" class="btn btn-gold">Explore Properties</a>
+          <a href="#confidence" class="btn btn-outline-light">Buy with Confidence Guide</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">9+</span>
+            <span class="stat-label">Prime Locations in Pakistan</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">PKR</span>
+            <span class="stat-label">Transparent Local Pricing</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">6-Step</span>
+            <span class="stat-label">Fraud &amp; Document Checklist</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">24/7</span>
+            <span class="stat-label">Suspicious Ad Reporting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEARCH & FILTER SECTION ================= -->
+    <section id="search" class="search-section" aria-label="Property Search and Filter">
+      <div class="container">
+        <div class="search-card">
+          <div class="search-header">
+            <div>
+              <h2>Find Your Ideal Property</h2>
+              <p>Filter properties by city, area, type, purpose, and budget in Pakistani Rupees.</p>
+            </div>
+            <span class="search-demo-tag">Filter Interface</span>
+          </div>
+
+          <form class="search-form" action="#properties" method="get">
+            <div class="form-field">
+              <label for="search-city">City</label>
+              <select id="search-city" name="city">
+                <option value="">All Cities</option>
+                <option value="karachi">Karachi</option>
+                <option value="lahore">Lahore</option>
+                <option value="islamabad">Islamabad</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-area">Area or Town</label>
+              <select id="search-area" name="area">
+                <option value="">All Areas</option>
+                <option value="dha-karachi">DHA Karachi</option>
+                <option value="bahria-town-karachi">Bahria Town Karachi</option>
+                <option value="gulshan-e-iqbal">Gulshan-e-Iqbal</option>
+                <option value="clifton">Clifton</option>
+                <option value="pechs">PECHS</option>
+                <option value="bahria-town-lahore">Bahria Town Lahore</option>
+                <option value="dha-lahore">DHA Lahore</option>
+                <option value="islamabad">Islamabad (F-7 / Sectors)</option>
+                <option value="bahria-town-islamabad">Bahria Town Islamabad</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-type">Property Type</label>
+              <select id="search-type" name="type">
+                <option value="">All Types</option>
+                <option value="house">House / Bungalow</option>
+                <option value="villa">Villa</option>
+                <option value="apartment">Apartment / Penthouse</option>
+                <option value="portion">Upper / Lower Portion</option>
+                <option value="plot">Residential Plot</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-purpose">Buy or Rent</label>
+              <select id="search-purpose" name="purpose">
+                <option value="">Buy &amp; Rent</option>
+                <option value="buy">Buy (For Sale)</option>
+                <option value="rent">Rent</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-min-price">Min Price (PKR)</label>
+              <select id="search-min-price" name="min_price">
+                <option value="">No Min</option>
+                <option value="50000">PKR 50,000 / mo</option>
+                <option value="150000">PKR 1.5 Lakh / mo</option>
+                <option value="10000000">PKR 1 Crore</option>
+                <option value="30000000">PKR 3 Crore</option>
+                <option value="50000000">PKR 5 Crore</option>
+                <option value="100000000">PKR 10 Crore</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="search-max-price">Max Price (PKR)</label>
+              <select id="search-max-price" name="max_price">
+                <option value="">No Max</option>
+                <option value="200000">PKR 2 Lakh / mo</option>
+                <option value="500000">PKR 5 Lakh / mo</option>
+                <option value="40000000">PKR 4 Crore</option>
+                <option value="80000000">PKR 8 Crore</option>
+                <option value="150000000">PKR 15 Crore</option>
+                <option value="250000000">PKR 25 Crore+</option>
+              </select>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-navy btn-full">Search Properties</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROPERTY LISTINGS SECTION ================= -->
+    <section id="properties" class="section properties-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Curated Pakistani Real Estate</span>
+          <h2>Explore Properties Across Pakistan</h2>
+          <p>
+            Browse residential listings across Karachi, Lahore, and Islamabad. Badges marked
+            <strong>Sample Verified</strong> are demonstration labels only—always inspect original
+            documents before purchase.
+          </p>
+        </div>
+
+        <!-- ===== BUY SUBSECTION ===== -->
+        <div id="buy" class="listing-group">
+          <div class="group-header">
+            <div>
+              <h3>Properties for Sale (Buy)</h3>
+              <p>Bungalows, luxury villas, and sea-facing apartments in top residential areas.</p>
+            </div>
+            <span class="group-pill">6 Featured Sale Listings</span>
+          </div>
+
+          <div class="property-grid">
+            <!-- Property 1: DHA Karachi -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=80"
+                  alt="Modern 500 square yards luxury bungalow in DHA Phase 8 Karachi"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">DHA Karachi &bull; Phase 8, Karachi</p>
+                <h4 class="property-title">Architectural 500 Sq. Yards Designer Bungalow</h4>
+                <p class="property-price">PKR 14.50 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>5</strong> Beds</li>
+                  <li><strong>6</strong> Baths</li>
+                  <li><strong>500</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Doc Check Passed</span>
+                  <a href="#prop-dha-karachi" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 2: Bahria Town Karachi -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+                  alt="Contemporary 240 square yards family villa in Bahria Town Karachi"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Bahria Town Karachi &bull; Precinct 10-A</p>
+                <h4 class="property-title">Contemporary 240 Sq. Yards Family Villa</h4>
+                <p class="property-price">PKR 3.45 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>4</strong> Beds</li>
+                  <li><strong>4</strong> Baths</li>
+                  <li><strong>240</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Doc Check Passed</span>
+                  <a href="#prop-bt-karachi" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 3: Clifton -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80"
+                  alt="Modern high-rise luxury apartment building in Clifton Karachi"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Clifton &bull; Block 4, Karachi</p>
+                <h4 class="property-title">Sea-View Luxury 3-Bed Penthouse Residence</h4>
+                <p class="property-price">PKR 6.80 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>3</strong> Beds</li>
+                  <li><strong>4</strong> Baths</li>
+                  <li><strong>310</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Doc Check Passed</span>
+                  <a href="#prop-clifton" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 4: PECHS -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80"
+                  alt="Newly built 240 square yards corner house in PECHS Karachi"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-standard">Standard Listing</span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">PECHS &bull; Block 6, Karachi</p>
+                <h4 class="property-title">Newly Built 240 Sq. Yards Corner House</h4>
+                <p class="property-price">PKR 7.25 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>4</strong> Beds</li>
+                  <li><strong>5</strong> Baths</li>
+                  <li><strong>240</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note muted">Verify Title Independently</span>
+                  <a href="#prop-pechs" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 5: DHA Lahore -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80"
+                  alt="Modern 500 square yards 1 Kanal residence in DHA Phase 6 Lahore"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">DHA Lahore &bull; Phase 6, Lahore</p>
+                <h4 class="property-title">Executive 1 Kanal Modern Residence</h4>
+                <p class="property-price">PKR 11.75 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>5</strong> Beds</li>
+                  <li><strong>6</strong> Baths</li>
+                  <li><strong>500</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Doc Check Passed</span>
+                  <a href="#prop-dha-lahore" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 6: Bahria Town Islamabad -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80"
+                  alt="Elegant 250 square yards modern house in Bahria Town Phase 7 Islamabad"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-buy">Buy</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Bahria Town Islamabad &bull; Phase 7</p>
+                <h4 class="property-title">10 Marla Smart Home with Terrace Lawn</h4>
+                <p class="property-price">PKR 5.40 Crore</p>
+                <ul class="property-specs">
+                  <li><strong>4</strong> Beds</li>
+                  <li><strong>5</strong> Baths</li>
+                  <li><strong>250</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Doc Check Passed</span>
+                  <a href="#prop-bt-isb" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ===== RENT SUBSECTION ===== -->
+        <div id="rent" class="listing-group">
+          <div class="group-header">
+            <div>
+              <h3>Properties for Rent</h3>
+              <p>Move-in-ready homes, portions, and luxury apartments with transparent lease terms.</p>
+            </div>
+            <span class="group-pill">3 Featured Rental Listings</span>
+          </div>
+
+          <div class="property-grid">
+            <!-- Property 7: Gulshan-e-Iqbal -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+                  alt="Bright 120 square yards modern living interior for rent in Gulshan-e-Iqbal Karachi"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-rent">Rent</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Gulshan-e-Iqbal &bull; Block 13-D, Karachi</p>
+                <h4 class="property-title">Renovated 120 Sq. Yards Upper Portion</h4>
+                <p class="property-price">PKR 95,000 <span class="price-unit">/ month</span></p>
+                <ul class="property-specs">
+                  <li><strong>3</strong> Beds</li>
+                  <li><strong>3</strong> Baths</li>
+                  <li><strong>120</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Landlord Check</span>
+                  <a href="#prop-gulshan" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 8: Bahria Town Lahore -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
+                  alt="Double-story 240 square yards family home for rent in Bahria Town Lahore"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-rent">Rent</span>
+                <span class="badge-standard">Standard Listing</span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Bahria Town Lahore &bull; Sector C</p>
+                <h4 class="property-title">Furnished 240 Sq. Yards Double-Story Home</h4>
+                <p class="property-price">PKR 1.85 Lakh <span class="price-unit">/ month</span></p>
+                <ul class="property-specs">
+                  <li><strong>4</strong> Beds</li>
+                  <li><strong>4</strong> Baths</li>
+                  <li><strong>240</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note muted">Verify Lease Terms</span>
+                  <a href="#prop-bt-lahore" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Property 9: Islamabad -->
+            <article class="property-card">
+              <div class="property-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+                  alt="Luxury modern apartment living room for rent in Sector F-7 Islamabad"
+                  loading="lazy"
+                />
+                <span class="badge-purpose badge-rent">Rent</span>
+                <span class="badge-verified" title="Sample demonstration verification badge">
+                  &#10003; Sample Verified
+                </span>
+              </div>
+              <div class="property-body">
+                <p class="property-location">Islamabad &bull; Sector F-7/2</p>
+                <h4 class="property-title">Margalla-Facing Executive Apartment</h4>
+                <p class="property-price">PKR 3.20 Lakh <span class="price-unit">/ month</span></p>
+                <ul class="property-specs">
+                  <li><strong>3</strong> Beds</li>
+                  <li><strong>3</strong> Baths</li>
+                  <li><strong>220</strong> sq. yards</li>
+                </ul>
+                <div class="property-footer">
+                  <span class="seller-note">Sample Landlord Check</span>
+                  <a href="#prop-islamabad" class="btn btn-sm btn-navy">View Details</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROPERTY VERIFICATION & FRAUD PROTECTION ================= -->
+    <section id="confidence" class="section confidence-section">
+      <div class="container">
+        <div class="section-heading section-heading-light">
+          <span class="section-eyebrow eyebrow-gold">Fraud Protection &amp; Buyer Awareness</span>
+          <h2>Buy Property with Confidence</h2>
+          <p>
+            Real estate fraud—such as fake allotment files, duplicate bookings, and misleading ads—can
+            put your savings at risk. Follow PropertyGuard’s safety framework before paying a rupee.
+          </p>
+        </div>
+
+        <div class="confidence-grid">
+          <article class="confidence-card">
+            <div class="conf-icon" aria-hidden="true">01</div>
+            <h3>Property Document Verification</h3>
+            <p>
+              Always inspect original title records: Registered Sale Deed (Registry), Allotment
+              Letter, Transfer Order, Mutation (<em>Inteqal</em>), <em>Fard-e-Malkiyat</em>, and
+              approved building plans / NOCs issued by SBCA, CDA, LDA, or KDA.
+            </p>
+          </article>
+
+          <article class="confidence-card">
+            <div class="conf-icon" aria-hidden="true">02</div>
+            <h3>Ownership Verification Guidance</h3>
+            <p>
+              Confirm that the seller’s CNIC matches the recorded owner name. Trace the full chain of
+              ownership and complete biometric verification in person at the Sub-Registrar or housing
+              authority transfer office.
+            </p>
+          </article>
+
+          <article class="confidence-card">
+            <div class="conf-icon" aria-hidden="true">03</div>
+            <h3>Beware of Fake Property Ads</h3>
+            <p>
+              Be cautious of listings priced far below market value, stock photos reused across
+              cities, or agents pressuring you to send urgent “token money” via mobile wallet before
+              visiting the site or seeing original files.
+            </p>
+          </article>
+
+          <article class="confidence-card">
+            <div class="conf-icon" aria-hidden="true">04</div>
+            <h3>Sample Verified Seller Standards</h3>
+            <p>
+              Listings carrying our <strong>Sample Verified</strong> label demonstrate how
+              PropertyGuard reviews seller identity, contact ownership, and initial document previews.
+              These badges are illustrative and do not replace official legal verification.
+            </p>
+          </article>
+
+          <article class="confidence-card">
+            <div class="conf-icon" aria-hidden="true">05</div>
+            <h3>Check Legal Documents First</h3>
+            <p>
+              Engage an independent property lawyer to screen for court stay orders, bank mortgages,
+              pending utility/society dues, or disputed inheritance claims before signing an
+              agreement (<em>Bayana</em>) or issuing a pay order.
+            </p>
+          </article>
+
+          <article class="confidence-card confidence-card-action">
+            <div class="conf-icon conf-icon-alert" aria-hidden="true">!</div>
+            <h3>Report a Suspicious Listing</h3>
+            <p>
+              Spotted a duplicate file, unrealistically cheap offer, impersonated owner, or
+              misleading advertisement? Flag it immediately so other Pakistani buyers stay protected.
+            </p>
+            <a href="#report-listing" class="btn btn-gold btn-sm">Report Suspicious Listing</a>
+          </article>
+        </div>
+
+        <!-- Mandatory Safety Notice -->
+        <aside class="safety-notice" aria-label="Official Property Verification Safety Notice">
+          <div class="safety-notice-icon" aria-hidden="true">&#9888;</div>
+          <div class="safety-notice-content">
+            <h4>Important Buyer Safety Notice — Demonstration Verification Labels</h4>
+            <p>
+              PropertyGuard uses <strong>sample verification labels</strong> for demonstration and
+              educational purposes only and does <strong>not</strong> claim or guarantee that any
+              listed property or seller has been legally verified. Buyers and renters are strongly
+              encouraged to verify ownership, title deeds, NOCs, and transfer status directly
+              through the relevant Pakistani authorities (Board of Revenue, Sub-Registrar Office,
+              SBCA, LDA, CDA, KDA, DHA, or Bahria Town official transfer offices) before making any
+              payment.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= TRUSTED CONSTRUCTION COMPANIES ================= -->
+    <section id="companies" class="section companies-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Developers &amp; Housing Authorities</span>
+          <h2>Construction Companies &amp; Project Directory</h2>
+          <p>
+            We clearly separate <strong>Officially Verified Partnerships (Sample)</strong> from
+            well-known developers and authorities <strong>Listed for Reference Only</strong>.
+          </p>
+        </div>
+
+        <!-- Clear Distinction Legend -->
+        <div class="partnership-legend" role="note" aria-label="Partnership Status Explanation">
+          <div class="legend-item">
+            <span class="partner-badge partner-verified">Officially Verified Partner (Sample)</span>
+            <p>
+              Demonstration partnership badge indicating sample documentation, project NOC
+              disclosure, and direct developer contact verification.
+            </p>
+          </div>
+          <div class="legend-item">
+            <span class="partner-badge partner-reference">Listed for Reference Only</span>
+            <p>
+              Independent directory profile for buyer awareness. No formal partnership is claimed;
+              verify all files directly at the authority’s official office.
+            </p>
+          </div>
+        </div>
+
+        <div class="companies-grid">
+          <!-- Company 1: Al-Khalq Group -->
+          <article class="company-card company-card-partner">
+            <div class="company-banner">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                alt="Modern glass high-rise commercial and residential tower representing Al-Khalq Group"
+                loading="lazy"
+              />
+              <span class="partner-badge partner-verified">Officially Verified Partner (Sample)</span>
+            </div>
+            <div class="company-body">
+              <div class="company-logo-row">
+                <div class="company-emblem" aria-hidden="true">AK</div>
+                <div>
+                  <h3>Al-Khalq Group</h3>
+                  <span class="company-city">Karachi &amp; Lahore Projects</span>
+                </div>
+              </div>
+              <p>
+                Residential and mixed-use developer focused on transparent booking agreements,
+                scheduled construction milestones, and authority-approved structural layouts for
+                middle- and upper-income families.
+              </p>
+              <div class="company-meta">
+                <span>Status: <strong>Sample Partner</strong></span>
+                <span>Focus: Vertical Residences</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Company 2: Roshan Residences -->
+          <article class="company-card company-card-partner">
+            <div class="company-banner">
+              <img
+                src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80"
+                alt="Contemporary residential courtyard and townhouses representing Roshan Residences"
+                loading="lazy"
+              />
+              <span class="partner-badge partner-verified">Officially Verified Partner (Sample)</span>
+            </div>
+            <div class="company-body">
+              <div class="company-logo-row">
+                <div class="company-emblem" aria-hidden="true">RR</div>
+                <div>
+                  <h3>Roshan Residences</h3>
+                  <span class="company-city">Islamabad &amp; Karachi</span>
+                </div>
+              </div>
+              <p>
+                Boutique residential builder delivering gated smart townhouses and energy-efficient
+                apartments with clear installment schedules and sample pre-sale document disclosure.
+              </p>
+              <div class="company-meta">
+                <span>Status: <strong>Sample Partner</strong></span>
+                <span>Focus: Gated Townhouses</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Company 3: Bahria Town -->
+          <article class="company-card company-card-reference">
+            <div class="company-banner">
+              <img
+                src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80"
+                alt="Master-planned suburban villas representing Bahria Town housing developments"
+                loading="lazy"
+              />
+              <span class="partner-badge partner-reference">Listed for Reference Only</span>
+            </div>
+            <div class="company-body">
+              <div class="company-logo-row">
+                <div class="company-emblem emblem-slate" aria-hidden="true">BT</div>
+                <div>
+                  <h3>Bahria Town</h3>
+                  <span class="company-city">Karachi, Lahore &amp; Islamabad</span>
+                </div>
+              </div>
+              <p>
+                One of Pakistan’s largest private master-planned communities featuring residential
+                precincts, parks, and commercial zones. <em>Listed for public reference only</em>—verify
+                file status at official Bahria Town transfer offices.
+              </p>
+              <div class="company-meta">
+                <span>Status: <strong>Reference Directory</strong></span>
+                <span>Not an Official Partner</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Company 4: DHA -->
+          <article class="company-card company-card-reference">
+            <div class="company-banner">
+              <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80"
+                alt="Modern residential boulevard and luxury homes representing DHA sectors in Pakistan"
+                loading="lazy"
+              />
+              <span class="partner-badge partner-reference">Listed for Reference Only</span>
+            </div>
+            <div class="company-body">
+              <div class="company-logo-row">
+                <div class="company-emblem emblem-slate" aria-hidden="true">DHA</div>
+                <div>
+                  <h3>DHA (Defence Housing Authority)</h3>
+                  <span class="company-city">Karachi, Lahore &amp; Islamabad</span>
+                </div>
+              </div>
+              <p>
+                Well-known statutory housing authority overseeing planned urban phases across major
+                Pakistani cities. <em>Listed for public reference only</em>—confirm NDC and allotment
+                records directly through official DHA offices.
+              </p>
+              <div class="company-meta">
+                <span>Status: <strong>Reference Directory</strong></span>
+                <span>Not an Official Partner</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT US SECTION ================= -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1000&q=80"
+            alt="Bright modern residential interior symbolizing safe and transparent home ownership in Pakistan"
+            loading="lazy"
+          />
+          <div class="about-quote-card">
+            <p>“PropertyGuard – Your Trust, Our Priority. Buy Property with Confidence.”</p>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">About PropertyGuard</span>
+          <h2>Making Pakistan Real Estate Safer, Simpler &amp; More Transparent</h2>
+          <p>
+            Buying, selling, or renting property in Pakistan should never feel like a gamble.
+            Families and overseas Pakistanis often face unclear paperwork, inflated claims, and fake
+            online advertisements. <strong>PropertyGuard</strong> was created to change that
+            experience by placing buyer education and listing clarity at the center of every search.
+          </p>
+          <p>
+            From DHA Karachi and Clifton to Bahria Town Lahore and Islamabad’s premier sectors,
+            PropertyGuard brings together curated property listings, PKR-first price clarity,
+            transparent developer distinctions, and step-by-step document verification guidance so
+            you can make informed decisions with peace of mind.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <h4>Transparency First</h4>
+              <p>Clear separation between sample-verified listings, sample partners, and reference listings.</p>
+            </div>
+            <div class="pillar">
+              <h4>Scam Prevention</h4>
+              <p>Practical checklists that help buyers spot fake files and verify records with authorities.</p>
+            </div>
+            <div class="pillar">
+              <h4>Nationwide Focus</h4>
+              <p>Focused coverage across Karachi, Lahore, and Islamabad’s most sought-after communities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2>Contact PropertyGuard</h2>
+          <p>
+            Have a question about a listing, want to share feedback, or need guidance on our safety
+            checklist? Reach out to our team.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Pakistan Support &amp; Fraud Desk</h3>
+            <p class="contact-lead">
+              PropertyGuard – Your Trust, Our Priority. Connect with our support desk for general
+              property inquiries or listing safety concerns.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="detail-label">Email Address</span>
+                <a href="mailto:info@propertyguard.pk">info@propertyguard.pk</a>
+              </li>
+              <li>
+                <span class="detail-label">Helpline (Placeholder)</span>
+                <a href="tel:+922135800000">+92 (021) 3580-0000</a>
+              </li>
+              <li>
+                <span class="detail-label">Karachi Office (Placeholder)</span>
+                <span>Suite 402, Clifton Business Center, Block 4, Clifton, Karachi</span>
+              </li>
+              <li>
+                <span class="detail-label">Lahore &amp; Islamabad Desks</span>
+                <span>DHA Phase 6, Lahore &bull; Blue Area, Islamabad</span>
+              </li>
+              <li>
+                <span class="detail-label">Office Hours</span>
+                <span>Monday – Saturday: 9:00 AM – 7:00 PM (PKT)</span>
+              </li>
+            </ul>
+
+            <div class="contact-reminder">
+              <strong>Note:</strong> PropertyGuard never asks for advance token payments via personal
+              mobile wallets or unverified bank accounts.
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Send Us a Message</h3>
+            <form class="contact-form" action="#contact" method="post">
+              <div class="form-field">
+                <label for="contact-name">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="e.g., Ayesha Khan"
+                  required
+                />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="contact-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="name@example.com"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="contact-phone"
+                    name="phone"
+                    placeholder="+92 300 0000000"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us the area, property type, or question you need help with..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full">Submit Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-footer">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+              <path
+                d="M18 3L5 8.5V17.5C5 25.5 10.6 32.1 18 34C25.4 32.1 31 25.5 31 17.5V8.5L18 3Z"
+                fill="#102A43"
+                stroke="#C9A227"
+                stroke-width="2"
+              />
+              <path
+                d="M11.5 18.5L18 13L24.5 18.5V25H20.5V20.5H15.5V25H11.5V18.5Z"
+                fill="#C9A227"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name brand-name-light">Property<span>Guard</span></span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          PropertyGuard – Your Trust, Our Priority. Buy Property with Confidence.
+        </p>
+        <p class="footer-desc">
+          A Pakistan-focused real estate discovery platform championing document awareness, clear PKR
+          listings, and scam-free property decisions.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#properties">All Properties</a></li>
+          <li><a href="#buy">Buy Property</a></li>
+          <li><a href="#rent">Rent Property</a></li>
+          <li><a href="#companies">Construction Companies</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Locations</h4>
+        <ul>
+          <li><a href="#buy">DHA Karachi</a></li>
+          <li><a href="#buy">Bahria Town Karachi</a></li>
+          <li><a href="#rent">Gulshan-e-Iqbal</a></li>
+          <li><a href="#buy">Clifton &amp; PECHS</a></li>
+          <li><a href="#buy">DHA Lahore</a></li>
+          <li><a href="#rent">Bahria Town Lahore</a></li>
+          <li><a href="#rent">Islamabad &amp; Bahria Town Islamabad</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Safety Guidelines &amp; Contact</h4>
+        <ul>
+          <li><a href="#confidence">Document Verification Checklist</a></li>
+          <li><a href="#confidence">Spot Fake Property Ads</a></li>
+          <li><a href="#report-listing">Report Suspicious Listing</a></li>
+          <li><a href="mailto:info@propertyguard.pk">info@propertyguard.pk</a></li>
+          <li><span>+92 (021) 3580-0000 (Placeholder)</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 PropertyGuard Pakistan. All rights reserved.</p>
+        <p>
+          Sample verification badges are for demonstration only. Always verify title records with
+          official Pakistani authorities.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PURE CSS PROPERTY DETAIL MODALS (:target) ================= -->
+  <!-- Modal 1: DHA Karachi -->
+  <div id="prop-dha-karachi" class="modal" role="dialog" aria-labelledby="modal-title-1">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=80"
+        alt="DHA Phase 8 Karachi 500 square yards bungalow"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-1">Architectural 500 Sq. Yards Designer Bungalow</h3>
+        <p class="modal-location">DHA Karachi &bull; Phase 8, Karachi</p>
+        <p class="modal-price">PKR 14.50 Crore</p>
+        <p class="modal-desc">
+          Double-unit modern residence featuring 5 bedrooms, 6 bathrooms, basement lounge, imported
+          kitchen fittings, servant quarters, and a 2-car porch in a quiet DHA Phase 8 street.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 500 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 5</li>
+          <li><strong>Bathrooms:</strong> 6</li>
+          <li><strong>Sample Docs:</strong> Allotment &amp; Site Plan Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Verification labels are sample badges only. Confirm NDC and transfer records at
+          the official DHA Karachi office before payment.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Bahria Town Karachi -->
+  <div id="prop-bt-karachi" class="modal" role="dialog" aria-labelledby="modal-title-2">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+        alt="Bahria Town Karachi 240 square yards family villa"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-2">Contemporary 240 Sq. Yards Family Villa</h3>
+        <p class="modal-location">Bahria Town Karachi &bull; Precinct 10-A</p>
+        <p class="modal-price">PKR 3.45 Crore</p>
+        <p class="modal-desc">
+          Ready-to-move 4-bedroom villa near parks, mosque, and commercial avenue with spacious
+          drawing/dining area, rooftop terrace, and gated 24/7 security.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 240 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 4</li>
+          <li><strong>Bathrooms:</strong> 4</li>
+          <li><strong>Sample Docs:</strong> Possession &amp; File Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Always verify allotment status and dues directly at the Bahria Town Karachi
+          transfer office.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Clifton -->
+  <div id="prop-clifton" class="modal" role="dialog" aria-labelledby="modal-title-3">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80"
+        alt="Clifton Block 4 luxury sea-view penthouse"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-3">Sea-View Luxury 3-Bed Penthouse Residence</h3>
+        <p class="modal-location">Clifton &bull; Block 4, Karachi</p>
+        <p class="modal-price">PKR 6.80 Crore</p>
+        <p class="modal-desc">
+          High-floor sea-facing penthouse apartment with wrap-around balcony, standby generator,
+          dedicated basement parking, and proximity to Clifton Beach and Dolmen Mall.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 310 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 3</li>
+          <li><strong>Bathrooms:</strong> 4</li>
+          <li><strong>Sample Docs:</strong> Sub-Lease &amp; SBCA NOC Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Confirm registered sub-lease and SBCA completion status with the Sub-Registrar
+          office before purchase.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: PECHS -->
+  <div id="prop-pechs" class="modal" role="dialog" aria-labelledby="modal-title-4">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80"
+        alt="PECHS Block 6 240 square yards corner house"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-standard">Standard Listing</span>
+        </div>
+        <h3 id="modal-title-4">Newly Built 240 Sq. Yards Corner House</h3>
+        <p class="modal-location">PECHS &bull; Block 6, Karachi</p>
+        <p class="modal-price">PKR 7.25 Crore</p>
+        <p class="modal-desc">
+          West-open corner house close to Shahrah-e-Faisal with marble flooring, two modern kitchens,
+          and easy access to schools and hospitals.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 240 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 4</li>
+          <li><strong>Bathrooms:</strong> 5</li>
+          <li><strong>Verification:</strong> Not yet sample-checked — inspect records independently</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Inspect original society lease, KDA/SBCA approvals, and seller CNIC prior to
+          token payment.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: DHA Lahore -->
+  <div id="prop-dha-lahore" class="modal" role="dialog" aria-labelledby="modal-title-5">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80"
+        alt="DHA Phase 6 Lahore 1 Kanal 500 square yards modern residence"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-5">Executive 1 Kanal Modern Residence</h3>
+        <p class="modal-location">DHA Lahore &bull; Phase 6, Lahore</p>
+        <p class="modal-price">PKR 11.75 Crore</p>
+        <p class="modal-desc">
+          Designer 5-bedroom home featuring double-height foyer, landscaped lawn, solar readiness,
+          and smart home security near main boulevard.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 500 sq. yards (1 Kanal)</li>
+          <li><strong>Bedrooms:</strong> 5</li>
+          <li><strong>Bathrooms:</strong> 6</li>
+          <li><strong>Sample Docs:</strong> Allocation &amp; Completion Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Confirm biometric transfer eligibility and NDC status at DHA Lahore office.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6: Bahria Town Islamabad -->
+  <div id="prop-bt-isb" class="modal" role="dialog" aria-labelledby="modal-title-6">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80"
+        alt="Bahria Town Phase 7 Islamabad 10 Marla smart home"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-buy">Buy</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-6">10 Marla Smart Home with Terrace Lawn</h3>
+        <p class="modal-location">Bahria Town Islamabad &bull; Phase 7</p>
+        <p class="modal-price">PKR 5.40 Crore</p>
+        <p class="modal-desc">
+          Solid-brick construction 4-bedroom home with landscaped patio, double-glazed windows, and
+          close proximity to commercial hub and GT Road access.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 250 sq. yards (10 Marla)</li>
+          <li><strong>Bedrooms:</strong> 4</li>
+          <li><strong>Bathrooms:</strong> 5</li>
+          <li><strong>Sample Docs:</strong> Allotment Letter Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Verify possession charges and ownership directly at the Bahria Town Islamabad
+          transfer office.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Inquire Now</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 7: Gulshan-e-Iqbal (Rent) -->
+  <div id="prop-gulshan" class="modal" role="dialog" aria-labelledby="modal-title-7">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+        alt="Gulshan-e-Iqbal Karachi renovated upper portion for rent"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-rent">Rent</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-7">Renovated 120 Sq. Yards Upper Portion</h3>
+        <p class="modal-location">Gulshan-e-Iqbal &bull; Block 13-D, Karachi</p>
+        <p class="modal-price">PKR 95,000 / month</p>
+        <p class="modal-desc">
+          Separate-entrance 3-bedroom upper portion with independent electric/gas meters, bright
+          lounge, and nearby access to University Road and parks.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 120 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 3</li>
+          <li><strong>Bathrooms:</strong> 3</li>
+          <li><strong>Sample Check:</strong> Owner ID &amp; Lease Draft Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Inspect the property in person and execute a stamped tenancy agreement with
+          police verification as required.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Request Viewing</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 8: Bahria Town Lahore (Rent) -->
+  <div id="prop-bt-lahore" class="modal" role="dialog" aria-labelledby="modal-title-8">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
+        alt="Bahria Town Lahore Sector C furnished family house for rent"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-rent">Rent</span>
+          <span class="badge-standard">Standard Listing</span>
+        </div>
+        <h3 id="modal-title-8">Furnished 240 Sq. Yards Double-Story Home</h3>
+        <p class="modal-location">Bahria Town Lahore &bull; Sector C</p>
+        <p class="modal-price">PKR 1.85 Lakh / month</p>
+        <p class="modal-desc">
+          Well-maintained 4-bedroom home with tasteful furniture, inverter AC units, car parking, and
+          easy walking distance to Grand Jamia Mosque and commercial sector.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 240 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 4</li>
+          <li><strong>Bathrooms:</strong> 4</li>
+          <li><strong>Verification:</strong> Standard listing — verify landlord ownership before deposit</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Confirm landlord’s CNIC and ownership document before paying security deposit.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Request Viewing</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 9: Islamabad F-7 (Rent) -->
+  <div id="prop-islamabad" class="modal" role="dialog" aria-labelledby="modal-title-9">
+    <a href="#properties" class="modal-backdrop" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#properties" class="modal-close" aria-label="Close details">&times;</a>
+      <img
+        src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+        alt="Islamabad Sector F-7 executive apartment interior for rent"
+        class="modal-img"
+      />
+      <div class="modal-body">
+        <div class="modal-badges">
+          <span class="badge-purpose badge-rent">Rent</span>
+          <span class="badge-verified">&#10003; Sample Verified</span>
+        </div>
+        <h3 id="modal-title-9">Margalla-Facing Executive Apartment</h3>
+        <p class="modal-location">Islamabad &bull; Sector F-7/2</p>
+        <p class="modal-price">PKR 3.20 Lakh / month</p>
+        <p class="modal-desc">
+          Peaceful 3-bedroom luxury apartment near Jinnah Super Market with scenic Margalla Hills
+          views, elevator access, backup power, and dedicated security.
+        </p>
+        <ul class="modal-specs">
+          <li><strong>Size:</strong> 220 sq. yards</li>
+          <li><strong>Bedrooms:</strong> 3</li>
+          <li><strong>Bathrooms:</strong> 3</li>
+          <li><strong>Sample Check:</strong> Owner ID &amp; CDA Property Previewed (Demo)</li>
+        </ul>
+        <p class="modal-disclaimer">
+          Reminder: Always verify tenancy contract and landlord authority directly before paying rent
+          advance.
+        </p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold">Request Viewing</a>
+          <a href="#report-listing" class="btn btn-outline-navy">Report Listing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= REPORT SUSPICIOUS LISTING MODAL (:target) ================= -->
+  <div id="report-listing" class="modal" role="dialog" aria-labelledby="report-modal-title">
+    <a href="#confidence" class="modal-backdrop" aria-label="Close report dialog"></a>
+    <div class="modal-card modal-card-narrow">
+      <a href="#confidence" class="modal-close" aria-label="Close report dialog">&times;</a>
+      <div class="modal-body">
+        <span class="section-eyebrow">Fraud Prevention Desk</span>
+        <h3 id="report-modal-title">Report a Suspicious Property Listing</h3>
+        <p class="modal-desc">
+          Help protect buyers across Pakistan. Provide details of any fake advertisement, duplicate
+          allotment claim, or suspicious payment demand.
+        </p>
+
+        <form class="report-form" action="#confidence" method="post">
+          <div class="form-field">
+            <label for="report-title">Property Title or Location</label>
+            <input
+              type="text"
+              id="report-title"
+              name="listing_title"
+              placeholder="e.g., 240 Sq. Yards House in DHA Karachi"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="report-reason">Reason for Reporting</label>
+            <select id="report-reason" name="reason" required>
+              <option value="">Select a reason</option>
+              <option value="fake-price">Unrealistically low / bait pricing</option>
+              <option value="stolen-photos">Duplicate or stolen property photos</option>
+              <option value="advance-scam">Asking for advance token before inspection</option>
+              <option value="document-mismatch">Suspected fake allotment or ownership claim</option>
+              <option value="other">Other suspicious activity</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="report-details">Additional Details</label>
+            <textarea
+              id="report-details"
+              name="details"
+              rows="3"
+              placeholder="Describe what seemed suspicious..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="report-email">Your Email (Optional)</label>
+            <input
+              type="email"
+              id="report-email"
+              name="reporter_email"
+              placeholder="you@example.com"
+            />
+          </div>
+
+          <div class="modal-actions">
+            <button type="submit" class="btn btn-gold">Submit Report</button>
+            <a href="#confidence" class="btn btn-outline-navy">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
